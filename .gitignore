@@ -1,0 +1,11 @@
+
+venv/
+/venv/
+
+
+#env/secrets
+.env
+*.env
+
+appdb.db
+*.sqlite*
